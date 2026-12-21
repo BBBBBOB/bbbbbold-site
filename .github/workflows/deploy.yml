@@ -1,0 +1,64 @@
+name: Notion → bbbbbold.com
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # Actions 탭의 Run workflow 버튼: 바뀐 것이 없어도 다시 만듭니다
+  schedule:
+    - cron: '*/10 * * * *' # 10분마다 노션 확인 (바뀐 것이 없으면 몇 초 만에 끝납니다)
+    - cron: '41 18 * * *'  # 매일 새벽 3시 41분(일본 시간)에는 무조건 다시 만듭니다
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: write # 예약 실행이 60일 뒤 꺼지지 않게 유지
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.check.outputs.changed }}
+      stamp: ${{ steps.check.outputs.stamp }}
+      base_path: ${{ steps.pages.outputs.base_path }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: pages
+        uses: actions/configure-pages@v5
+      - id: check
+        run: node src/check.mjs
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          FORCE: ${{ github.event_name != 'schedule' || github.event.schedule == '41 18 * * *' }}
+      # GitHub는 저장소에 60일간 변화가 없으면 예약 실행을 끕니다. 매일 한 번 다시 켜 둡니다.
+      - if: github.event.schedule == '41 18 * * *'
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/deploy.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
+  deploy:
+    needs: check
+    if: needs.check.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm run sync
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      - run: npm run build
+        env:
+          STAMP: ${{ needs.check.outputs.stamp }}
+          BASE_PATH: ${{ needs.check.outputs.base_path }}
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - id: deploy
+        uses: actions/deploy-pages@v4
