@@ -6,6 +6,9 @@ import cfg from '../site.config.mjs';
 import { site, document, esc } from './render.mjs';
 
 const demo = process.argv.includes('--demo');
+// 도메인을 연결하기 전 임시 주소(아이디.github.io/저장소명/)에서도 보이도록 모든 주소 앞에 붙일 경로
+const BASE = (process.env.BASE_PATH || '').replace(/\/$/, '');
+const based = (h) => (BASE ? h.replace(/(href|src|poster)="\//g, `$1="${BASE}/`).replace(/( \/media\/)/g, ` ${BASE}/media/`) : h);
 const SRC = demo ? 'demo' : 'content', MEDIA = demo ? 'demo/img' : 'content/media', OUT = 'dist';
 const data = JSON.parse(await readFile(`${SRC}/content.json`, 'utf8'));
 await rm(OUT, { recursive: true, force: true });
@@ -27,7 +30,7 @@ for (const p of pages) {
   }
   const dir = path.join(OUT, p.path);
   await mkdir(dir, { recursive: true });
-  await writeFile(path.join(dir, 'index.html'), document(p, cfg));
+  await writeFile(path.join(dir, 'index.html'), based(document(p, cfg)));
 }
 await cp('src/style.css', `${OUT}/style.css`);
 await cp('src/site.js', `${OUT}/site.js`);
@@ -41,7 +44,7 @@ await writeFile(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<
 
 // 기존 노션 주소(/제목-32자리ID)로 들어온 방문자를 새 주소로 보냅니다.
 // 작품 제목을 바꿔 주소가 달라진 경우도 ID 끝 6자리로 찾아 보냅니다.
-const old = Object.fromEntries(works.map((w) => [w.id, `/work/${w.slug}/`]));
-old[cfg.notion.homePage] = '/';
-await writeFile(`${OUT}/404.html`, `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ページが見つかりません｜${esc(cfg.name)}</title><link rel="stylesheet" href="/style.css"><script>const m=${JSON.stringify(old)};const i=(location.pathname.match(/[0-9a-f]{32}/)||[])[0];const t=Object.entries(m).find(([k])=>location.pathname.replace(/\\/$/,'').endsWith(k.slice(-6)));const u=m[i]||(t&&t[1]);if(u)location.replace(u)</script></head><body><main><h1>ページが見つかりません</h1><p><a href="/">トップへ</a></p></main></body></html>`);
+const old = Object.fromEntries(works.map((w) => [w.id, `${BASE}/work/${w.slug}/`]));
+old[cfg.notion.homePage] = `${BASE}/`;
+await writeFile(`${OUT}/404.html`, based(`<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ページが見つかりません｜${esc(cfg.name)}</title><link rel="stylesheet" href="/style.css"><script>const m=${JSON.stringify(old)};const i=(location.pathname.match(/[0-9a-f]{32}/)||[])[0];const t=Object.entries(m).find(([k])=>location.pathname.replace(/\\/$/,'').endsWith(k.slice(-6)));const u=m[i]||(t&&t[1]);if(u)location.replace(u)</script></head><body><main><h1>ページが見つかりません</h1><p><a href="/">トップへ</a></p></main></body></html>`));
 console.log(`${pages.length}페이지 생성 → ${OUT}/`);

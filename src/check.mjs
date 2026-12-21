@@ -10,7 +10,11 @@ const ask = async (method, url, body) => {
     headers: { Authorization: `Bearer ${process.env.NOTION_TOKEN}`, 'Notion-Version': '2022-06-28', 'Content-Type': 'application/json' },
     body: body && JSON.stringify(body),
   });
-  if (!res.ok) throw new Error(`Notion ${res.status}: ${(await res.text()).slice(0, 200)}`);
+  if (!res.ok) {
+    const hint = { 401: 'NOTION_TOKEN이 틀렸거나 비어 있습니다. GitHub Secrets를 확인하세요.',
+      404: '페이지나 데이터베이스를 찾지 못했습니다. 노션에서 おび 페이지에 연결(Connections)을 추가했는지, site.config.mjs의 ID가 맞는지 확인하세요.' }[res.status] || '';
+    throw new Error(`Notion ${res.status} ${hint}\n${(await res.text()).slice(0, 300)}`);
+  }
   return res.json();
 };
 
@@ -26,7 +30,7 @@ do {
 const stamp = `${times.sort().at(-1)} ${count}`;
 
 let live = '';
-try { live = (await (await fetch(`${cfg.url}/stamp.txt`, { cache: 'no-store' })).text()).trim(); } catch {}
+try { live = (await (await fetch(`${(process.env.SITE_URL || cfg.url).replace(/\/$/, '')}/stamp.txt`, { cache: 'no-store' })).text()).trim(); } catch {}
 const changed = process.env.FORCE === 'true' || live !== stamp;
 console.log(changed ? `변경 있음 (사이트: ${live || '없음'} → 노션: ${stamp})` : `변경 없음 (${stamp})`);
 if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `changed=${changed}\nstamp=${stamp}\n`);
