@@ -8,7 +8,7 @@ import { site, document, esc } from './render.mjs';
 const demo = process.argv.includes('--demo');
 // 도메인을 연결하기 전 임시 주소(아이디.github.io/저장소명/)에서도 보이도록 모든 주소 앞에 붙일 경로
 const BASE = (process.env.BASE_PATH || '').replace(/\/$/, '');
-const based = (h) => (BASE ? h.replace(/(href|src|poster)="\//g, `$1="${BASE}/`).replace(/( \/media\/)/g, ` ${BASE}/media/`) : h);
+const based = (h) => (BASE ? h.replace(/(href|src|srcset|poster)="\//g, `$1="${BASE}/`).replace(/( \/media\/)/g, ` ${BASE}/media/`) : h);
 const SRC = demo ? 'demo' : 'content', MEDIA = demo ? 'demo/img' : 'content/media', OUT = 'dist';
 const data = JSON.parse(await readFile(`${SRC}/content.json`, 'utf8'));
 await rm(OUT, { recursive: true, force: true });
