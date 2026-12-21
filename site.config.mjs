@@ -16,7 +16,7 @@ export default {
   // 노션 페이지 ID (비밀값 아님)
   notion: {
     homePage: '2ee00318828247308ed91fe71374d5ed',
-    workDatabase: 'b7094777a6724cae861066ee5bf537bf',
+    workDatabase: '9eb2291a52c74d54a46c53800dff7884',
   },
   // Work 메뉴의 분류와 순서. 노션의 Role 값에서 만듭니다.
   genres: ['Video', 'Graphic'],
