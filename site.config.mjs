@@ -6,7 +6,7 @@ export default {
   alternateNames: ['おび', 'Obi', 'BBBBB_old'],
   jobTitle: '映像監督・アニメーション撮影・グラフィックデザイン',
   siteTitle: 'おび', // 브라우저 탭과 검색 결과에 나오는 사이트 제목
-  description: 'obi / Video, Graphic, Anime Compositing', // 검색 결과와 SNS 공유에 나오는 설명
+  description: 'Obi - Video, Graphic, Anime Compositing', // 검색 결과와 SNS 공유에 나오는 설명
   emails: ['obiworks81@gmail.com', 'bbbbb_old@signif.jp'],
   links: [
     ['Instagram', 'https://www.instagram.com/bbbbb_old/'],
@@ -24,6 +24,7 @@ export default {
   merge: { VIDEO: 'Video', Motion: 'Video', 'Graphic Design': 'Graphic' },
   // 분류로 쓰지 않을 값. 그 밖의 새 값은 메뉴 끝에 자동으로 추가됩니다.
   notInMenu: ['Anime Compositing', 'Director', 'Animator', 'Illustrator', 'Art Director', 'VTR', 'ALL'],
+  shareImage: '/og.jpg', // 첫 페이지, Work, About 링크를 공유할 때 나오는 이미지 (public 폴더, 1200×630)
   homeCount: 8, // 첫 화면에 보여줄 작품 수
   maxVideoMB: 400, // 노션에 직접 올린 영상 중 이보다 큰 원본은 건너뜁니다 (그 이하는 웹용으로 줄여서 올립니다)
 };
