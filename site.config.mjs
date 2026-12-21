@@ -5,8 +5,8 @@ export default {
   altName: 'おび',
   alternateNames: ['おび', 'Obi', 'BBBBB_old'],
   jobTitle: '映像監督・アニメーション撮影・グラフィックデザイン',
-  description:
-    'おび（Obi a.k.a BBBBB_old）のポートフォリオ。映像、グラフィックデザイン、イラスト、アニメ撮影など。',
+  siteTitle: 'おび', // 브라우저 탭과 검색 결과에 나오는 사이트 제목
+  description: 'obi / Video, Graphic, Anime Compositing', // 검색 결과와 SNS 공유에 나오는 설명
   emails: ['obiworks81@gmail.com', 'bbbbb_old@signif.jp'],
   links: [
     ['Instagram', 'https://www.instagram.com/bbbbb_old/'],

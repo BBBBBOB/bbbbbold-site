@@ -122,7 +122,7 @@ export function site({ works, about }, cfg) {
   const lead = recent[0] && cover(recent[0]);
 
   add({
-    path: '/', title: `${cfg.name}（${cfg.altName}）｜映像・アニメ撮影・デザイン`, desc: cfg.description, image: lead, kind: 'home',
+    path: '/', title: cfg.siteTitle, desc: cfg.description, image: lead, kind: 'home',
     main: `<section class="index"><header><h1>${esc(cfg.altName)}<span>${esc(cfg.name)}</span></h1>
 <div><a href="/work/">Work</a><ul>${cats()}</ul></div>
 <ul><li><a href="/about/">About</a></li>${cfg.links.map(([n, u]) => `<li>${ext(u, esc(n))}</li>`).join('')}</ul></header>
@@ -139,11 +139,11 @@ export function site({ works, about }, cfg) {
   const span = `${years[years.length - 1]}–${years[0]}`;
   const listing = (path, name, l) => `${bar(path)}<main class="listing"><div class="head"><h1>${esc(name)}</h1><span>${l.length}</span><div class="view" hidden><button type="button" data-view="grid" aria-pressed="true">Grid</button><button type="button" data-view="list" aria-pressed="false">List</button></div></div>${groups(l)}</main>`;
 
-  add({ path: '/work/', title: `Work｜${cfg.name}`, desc: `${cfg.name}の作品一覧（${span}、${works.length}点）。${genres.map(([v]) => label(v)).join('、')}。`, image: lead, main: listing('/work/', 'Work', works) });
+  add({ path: '/work/', title: `Work｜${cfg.siteTitle}`, desc: `${cfg.name}の作品一覧（${span}、${works.length}点）。${genres.map(([v]) => label(v)).join('、')}。`, image: lead, main: listing('/work/', 'Work', works) });
 
   for (const [v] of genres) {
     const l = works.filter((w) => w.genre.includes(v));
-    add({ path: tag('genre', v), title: `${label(v)}｜${cfg.name}`, desc: `${cfg.name}の${label(v)}作品（${l.length}点）：${cut(l.map((w) => w.title).join('、'), 90)}`, image: cover(l[0]), main: listing(tag('genre', v), label(v), l) });
+    add({ path: tag('genre', v), title: `${label(v)}｜${cfg.siteTitle}`, desc: `${cfg.name}の${label(v)}作品（${l.length}点）：${cut(l.map((w) => w.title).join('、'), 90)}`, image: cover(l[0]), main: listing(tag('genre', v), label(v), l) });
   }
 
   works.forEach((w, i) => {
@@ -158,7 +158,7 @@ export function site({ works, about }, cfg) {
     const desc = cut(`${w.title}（${w.year}）。${[...w.credit, ...w.genre].length ? `担当：${[...w.credit, ...w.genre].map(label).join('、')}。` : ''}${d}`, 150);
     const y = v?.url && youtube(v.url);
     add({
-      path: href(w), title: `${w.title}｜${cfg.name}`, desc, image: im, type: 'article', modified: w.edited,
+      path: href(w), title: `${w.title}｜${cfg.siteTitle}`, desc, image: im, type: 'article', modified: w.edited,
       ld: {
         '@type': 'CreativeWork', name: w.title, dateCreated: w.year, genre: w.genre, description: desc,
         url: cfg.url + href(w), contributor: { '@type': 'Person', name: cfg.name, alternateName: cfg.alternateNames, url: cfg.url + '/' },
@@ -176,7 +176,7 @@ export function site({ works, about }, cfg) {
   const reel = find(about, 'video');
   const aboutText = about.filter((b) => !['hr', 'toggle', 'video', 'image'].includes(b.k) && !own(b));
   const aboutFolds = about.filter((b) => b.k === 'toggle');
-  add({ path: '/about/', title: `About｜${cfg.name}（${cfg.altName}）`, desc: cfg.description, image: reel?.poster || lead,
+  add({ path: '/about/', title: `About｜${cfg.siteTitle}`, desc: cfg.description, image: reel?.poster || lead,
     main: `${bar('/about/')}<main><div class="info"><h1>About</h1><div><dl><dt>Mail</dt><dd>${
       cfg.emails.map((e) => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join('<br>')}</dd></dl></div><div class="words">${body(aboutText, { title: cfg.name })}</div></div>${
       aboutFolds.length ? `<div class="folds">${body(aboutFolds, { title: cfg.name })}</div>` : ''}${reel ? `<div class="hero">${videoHtml(reel, { title: 'REEL' }, reel.poster)}</div>` : ''}</main>` });
@@ -191,8 +191,8 @@ export function document(p, cfg) {
   const ld = JSON.stringify({ '@context': 'https://schema.org', ...(p.ld || person) }).replace(/</g, '\\u003c');
   return `<!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(p.title)}</title><meta name="description" content="${esc(p.desc)}"><link rel="canonical" href="${esc(url)}">
-<meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${esc(url)}"><meta property="og:type" content="${p.type || 'website'}"><meta property="og:site_name" content="${esc(cfg.name)}">${
+<title>${esc(p.title)}</title><meta name="description" content="${esc(p.desc)}"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="/icon-512.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="canonical" href="${esc(url)}">
+<meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${esc(url)}"><meta property="og:type" content="${p.type || 'website'}"><meta property="og:site_name" content="${esc(cfg.siteTitle)}">${
     image ? `<meta property="og:image" content="${esc(image)}">` : ''}<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/style.css"><script type="application/ld+json">${ld}</script></head>
 <body id="top"${p.kind ? ` class="${p.kind}"` : ''}>${p.main}<script src="/site.js" defer></script></body></html>`;

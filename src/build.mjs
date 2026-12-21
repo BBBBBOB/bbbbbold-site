@@ -34,6 +34,7 @@ for (const p of pages) {
 }
 await cp('src/style.css', `${OUT}/style.css`);
 await cp('src/site.js', `${OUT}/site.js`);
+await cp('public', OUT, { recursive: true }); // 사이트 아이콘 등 그대로 올릴 파일
 await writeFile(`${OUT}/CNAME`, new URL(cfg.url).hostname + '\n');
 await writeFile(`${OUT}/.nojekyll`, '');
 // 자동 갱신 확인용: 이 사이트를 만든 노션의 수정 시각
@@ -46,5 +47,5 @@ await writeFile(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<
 // 작품 제목을 바꿔 주소가 달라진 경우도 ID 끝 6자리로 찾아 보냅니다.
 const old = Object.fromEntries(works.map((w) => [w.id, `${BASE}/work/${w.slug}/`]));
 old[cfg.notion.homePage] = `${BASE}/`;
-await writeFile(`${OUT}/404.html`, based(`<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ページが見つかりません｜${esc(cfg.name)}</title><link rel="stylesheet" href="/style.css"><script>const m=${JSON.stringify(old)};const i=(location.pathname.match(/[0-9a-f]{32}/)||[])[0];const t=Object.entries(m).find(([k])=>location.pathname.replace(/\\/$/,'').endsWith(k.slice(-6)));const u=m[i]||(t&&t[1]);if(u)location.replace(u)</script></head><body><main><h1>ページが見つかりません</h1><p><a href="/">トップへ</a></p></main></body></html>`));
+await writeFile(`${OUT}/404.html`, based(`<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ページが見つかりません｜${esc(cfg.siteTitle)}</title><link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/style.css"><script>const m=${JSON.stringify(old)};const i=(location.pathname.match(/[0-9a-f]{32}/)||[])[0];const t=Object.entries(m).find(([k])=>location.pathname.replace(/\\/$/,'').endsWith(k.slice(-6)));const u=m[i]||(t&&t[1]);if(u)location.replace(u)</script></head><body><main><h1>ページが見つかりません</h1><p><a href="/">トップへ</a></p></main></body></html>`));
 console.log(`${pages.length}페이지 생성 → ${OUT}/`);
