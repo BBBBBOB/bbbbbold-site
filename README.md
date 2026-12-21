@@ -49,7 +49,8 @@ Work의 분류(Video, Graphic)는 노션의 **Role**에서 만듭니다. Motion�
 노션 갤러리에서 손으로 끌어 놓은 순서는 API로 받을 수 없어 `Order`로 정합니다.
 
 ## 파일
-- `site.config.mjs` 이름, 메일, 링크
+- `site.config.mjs` 사이트 제목, 설명, 메일, 링크
+- `public/` 사이트 아이콘. 바꾸려면 같은 이름의 정사각형 이미지로 교체
 - `src/style.css` 색과 글자, 간격. 배경색은 맨 위의 `--ground`
 - `src/render.mjs` 화면 구조
 - `src/sync.mjs` 노션 읽기
