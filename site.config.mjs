@@ -1,0 +1,29 @@
+// 사이트 전체 설정. 작품과 소개글은 노션에서 오므로 여기에 적지 않습니다.
+export default {
+  url: 'https://bbbbbold.com',
+  name: 'BBBBB_old',
+  altName: 'おび',
+  alternateNames: ['おび', 'Obi', 'BBBBB_old'],
+  jobTitle: '映像監督・アニメーション撮影・グラフィックデザイン',
+  description:
+    'おび（Obi a.k.a BBBBB_old）のポートフォリオ。映像、グラフィックデザイン、イラスト、アニメ撮影など。',
+  emails: ['obiworks81@gmail.com', 'bbbbb_old@signif.jp'],
+  links: [
+    ['Instagram', 'https://www.instagram.com/bbbbb_old/'],
+    ['X', 'https://x.com/bbbbb_old'],
+    ['Note', 'https://note.com/bbbbb_old'],
+  ],
+  // 노션 페이지 ID (비밀값 아님)
+  notion: {
+    homePage: '2ee00318828247308ed91fe71374d5ed',
+    workDatabase: 'b7094777a6724cae861066ee5bf537bf',
+  },
+  // Work 메뉴의 분류와 순서. 노션의 Role 값에서 만듭니다.
+  genres: ['Video', 'Graphic'],
+  // 합치거나 이름을 바꿀 값: 노션의 Role → 사이트의 분류
+  merge: { VIDEO: 'Video', Motion: 'Video', 'Graphic Design': 'Graphic' },
+  // 분류로 쓰지 않을 값. 그 밖의 새 값은 메뉴 끝에 자동으로 추가됩니다.
+  notInMenu: ['Anime Compositing', 'Director', 'Animator', 'Illustrator', 'Art Director', 'VTR', 'ALL'],
+  homeCount: 8, // 첫 화면에 보여줄 작품 수
+  maxVideoMB: 400, // 노션에 직접 올린 영상 중 이보다 큰 원본은 건너뜁니다 (그 이하는 웹용으로 줄여서 올립니다)
+};

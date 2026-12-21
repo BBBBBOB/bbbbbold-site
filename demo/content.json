@@ -1,0 +1,3680 @@
+{
+ "works": [
+  {
+   "id": "41cbfd7940f6809d9473ef0bccdd701c",
+   "title": "HOURGLASS",
+   "slug": "hourglass-dd701c",
+   "year": "2026",
+   "role": [
+    "Director",
+    "Anime Compositing",
+    "VIDEO"
+   ],
+   "genre": [
+    "Game",
+    "Music"
+   ],
+   "order": 0,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "41cbfd7940f6809d9473ef0bccdd701c.webp",
+     "small": "41cbfd7940f6809d9473ef0bccdd701c.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/58veP-4zgUk"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "THE IDOLM@STER CINDERELLA GIRLS 15周年楽曲「HOURGLASS」MVで、監督・撮影を担当いたしました！"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "スタッフの愛と情熱が詰まった作品になりました。15周年、おめでとうございます！！"
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "撮影ビフォーアフター＆カラーコンテ"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Xで見る",
+         "href": "https://x.com/bbbbb_old/status/2123043688729440658"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "Credits"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "監督 / 撮影監督：おび（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "作画監督 / キャラクターデザイン / LO / 第二原画：もふじろ〜。（bees inc.）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "第二原画・動画：あかぎり、お水、ういう（bees inc.）、行徳 亜純、竜な竜、8root5（bees inc.）、マチノ（bees inc.）、みずみ（bees inc.）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "仕上げ：あだちあき、あるみす、上甲愛士（bees inc.）、LOVE SALON、Ruhuna"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "アニメーションプロデューサー：YAMAAD（bees inc.）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "アニメーション制作進行：ふな（bees inc.）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "2Dエフェクト：田中響"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "3Dエフェクト：三瓶 伶真（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "CGデザイナー：都築 七海（FLIGHTGRAF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "CG制作進行：根岸 大樹（FLIGHTGRAF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "背景美術：河内 美緒（キューン・プラント）、ピョピョ・ヤダナ（キューン・プラント）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "3DLO：妹脊 百合子（キューン・プラント）、上山 万波（キューン・プラント）、田中 志乃（キューン・プラント）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "美術制作進行：葛󠄀西 栞菜（キューン・プラント）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "ロゴデザイン：井上 寛"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "ロゴモーション：azma（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "プロデューサー：伊藤 夢（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "アニメーション制作：bees inc."
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "制作：SIGNIF Inc."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "323bfd7940f6800192ecfff862515426",
+   "title": "THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY",
+   "slug": "the-idolm-ster-cinderella-girls-15th-anniversary-515426",
+   "year": "2026",
+   "role": [
+    "Director",
+    "Motion",
+    "Graphic Design"
+   ],
+   "genre": [
+    "Branding"
+   ],
+   "order": 1,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "323bfd7940f6800192ecfff862515426.webp",
+     "small": "323bfd7940f6800192ecfff862515426.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "15周年を記念するロゴとモーションデザインを担当しました！"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "Director / Design: BBBBB_old (SIGNIF)\nAssistant Designer: Akari Kumagai (SIGNIF)\nProducer: Musashi Ito (SIGNIF)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3a4bfd7940f680c196e1d4fb47639b24",
+   "title": "MyGO!!!!!「羅永線」",
+   "slug": "mygo-639b24",
+   "year": "2026",
+   "role": [
+    "Director",
+    "Anime Compositing"
+   ],
+   "genre": [
+    "Music",
+    "Game"
+   ],
+   "order": 2,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "3a4bfd7940f680c196e1d4fb47639b24.webp",
+     "small": "3a4bfd7940f680c196e1d4fb47639b24.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/4as52H1v3XI"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "MyGO!!!!!「羅永線」\nMVの監督・撮影を担当いたしました。\nどうぞよろしくお願いします！！"
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "［MV Staff Credits］"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "監督・撮影：おび（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "キャラクターデザイン・イラストレーション：雨森ほわ"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "アニメーター：Aki、あまのとう、うし、Souupbox"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "アシスタントデザイナー：K島、4O（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "プロデューサー：河崎 義輝（SIGNIF）、伊藤 夢（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "制作：SIGNIF Inc."
+        }
+       ]
+      },
+      {
+       "k": "hr"
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "背景美術："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "［株式会社クリープ（Cre-p）］"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "2Dデザイナー：小佐野 詢、ブーフォン・トエン、キム・チェウォン"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "3Dデザイナー：宮崎 渉、青木 優到"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "制作進行：保家 倫大郎、永井 伽怜"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "［GKVStudio］"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "2Dデザイナー：PHAM THANH LONG、TRAN NGOC TOAN"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "［有限会社クリエイティブハウスポケット］"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "2Dデザイナー：加藤 嵩大、高倉 稜、折笠 恵美、西村 えり花"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "271bfd7940f680d0a030d2d8ec59ed9d",
+   "title": "MyGO!!!!!「エガクミライ」MV",
+   "slug": "mygo-mv-59ed9d",
+   "year": "2025",
+   "role": [
+    "Anime Compositing"
+   ],
+   "genre": [
+    "Game",
+    "Music"
+   ],
+   "order": 3,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "271bfd7940f680d0a030d2d8ec59ed9d.webp",
+     "small": "271bfd7940f680d0a030d2d8ec59ed9d.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/55QclsX-8dg"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "今回、初めてアニメーション撮影監督として参加しました。\n素晴らしいスタッフの方々と楽しく作りましたのでたくさん見てください！！"
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "Credits"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "「エガクミライ」"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "作詞・作曲：太志(Aqua Timez)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "編曲：大介(Aqua Timez)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "監督・コンテ演出・キャラクターデザイン・作画監督：のをか (STUDIO NOWOKA)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "スーパーバイザー・原画：humuu"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "原画：いぬポテト、ウサホリ、うし、大文字のあーる、幽世レイ、かつ、水母毛布、こた、さっく咲、すいず、ダイ、超電導、長江春芳、ネコウヤ、ねこパンツ、ぱや、ひがしの、ひげ、ぴろ式、ピンぽんぽ、ベイツン、ぼんさい、松舵、みたまご、めだい、めたぼ、めもら、もふじろ～、cacaotane、JDGE、mi、my0nruri (hakumei)、Ozido、souupbox、StudioXD (スタジオプリコンポーズ)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "動画・第二原画：お水、紺のプリン、しまうま、フカシギ、ZYES"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "背景美術：カブスープ"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "実写撮影：平岡強"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "実写撮影助手：佐原孝兵"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "実写制作：畠山公志"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "実写オフラインエディター：野原大祐"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "カラリスト：井塚祐真"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "実写プロデューサー：寺地真一"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "実写制作プロダクション：株式会社アシタへ"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "撮影監督・編集：おび (SIGNIF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "ロゴデザイン・クレジットデザイン：かねこあみ"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "制作進行：古賀貴大 (スタジオステレーション)、テナテル"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "プロデューサー・制作進行：YAMAAD (STUDIO NOWOKA)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "プロデューサー：伊藤夢 (SIGNIF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "アニメーション制作：スタジオのをか"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "制作：SIGNIF Inc."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "391bfd7940f6803393b2e2584f4ef288",
+   "title": "パッチワーク・ヒーロー/緋八マナ",
+   "slug": "4ef288",
+   "year": "2026",
+   "role": [
+    "Anime Compositing"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 4,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "391bfd7940f6803393b2e2584f4ef288.webp",
+     "small": "391bfd7940f6803393b2e2584f4ef288.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/lgS25Ru0kEM"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "にじさんじ所属・緋八マナさんのオリジナル楽曲「パッチワーク・ヒーロー」のMVにて、撮影監督として参加しました！スタッフ全員が力を合わせて、楽しい映像を作りました。ぜひたくさんご覧ください！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "164bfd7940f680faa942db1d95e34e04",
+   "title": "MyGO!!!!!「夜隠染」",
+   "slug": "mygo-e34e04",
+   "year": "2024",
+   "role": [
+    "Illustrator",
+    "Animator",
+    "VIDEO"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 5,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "164bfd7940f680faa942db1d95e34e04.webp",
+     "small": "164bfd7940f680faa942db1d95e34e04.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/7kPyHJ2SA9g"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "夜隠染（Yokaze）のイラスト、アニメーションを担当しました。"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "今回のYokazeでは彼女たちが秋の夜の都市を散歩するイメージを描きました。\nMyGO!!!!!の舞台である池袋、目白などいろんな場所を直接訪問して背景にも力を入れました。"
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "MV Credits"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Director / Compositor："
+        },
+        {
+         "t": "平井 秀次",
+         "href": "https://shujihirai.com"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Character Design / Illustrator / Animator："
+        },
+        {
+         "t": "BBBBB_old",
+         "href": "https://www.instagram.com/bbbbb_old/"
+        },
+        {
+         "t": " (SIGNIF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Background Art："
+        },
+        {
+         "t": "杉 英恵",
+         "href": "https://www.instagram.com/sugihanae/"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Title Design / Typography："
+        },
+        {
+         "t": "柊綴",
+         "href": "https://x.com/hiiragi_tudu"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Animator："
+        },
+        {
+         "t": "ひろつぐ",
+         "href": "https://x.com/donbeumai"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Producer：河崎 義輝 (SIGNIF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Production Manager："
+        },
+        {
+         "t": "伊藤 夢",
+         "href": "https://www.instagram.com/musashito_/"
+        },
+        {
+         "t": " (SIGNIF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Production："
+        },
+        {
+         "t": "SIGNIF Inc.",
+         "href": "https://signif.jp"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "323bfd7940f6805a92c8cd8f3cfb9892",
+   "title": "ポケモン30周年記念スペシャルムービー",
+   "slug": "30-fb9892",
+   "year": "2026",
+   "role": [
+    "Anime Compositing"
+   ],
+   "genre": [
+    "PV"
+   ],
+   "order": 6,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "323bfd7940f6805a92c8cd8f3cfb9892.webp",
+     "small": "323bfd7940f6805a92c8cd8f3cfb9892.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/X618m65s3Gg"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "「ポケモン30周年記念スペシャルムービー」にアニメ撮影で参加しました！"
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "Credits"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Creative Director：Yuta Okuyama (SIX)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Planner："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Yusuke Amagai (SIX)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Mitasuhiro Masuda (HAKUHODO)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Account Executive：Yuichi Fukasawa (HAKUHODO)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Producer："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Masahiro Kawaguchi (AOI Pro.)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Shunki Inoue (AOI Pro.)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Production Manager：Reiji Hamasaki (AOI Pro.)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Director：Takumi Shiga (CAVIAR)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Animation Director："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Masanobu Hiraoka (CAVIAR/mimoid)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Yuta Kuniyasu (CALF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Animation Producer："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Kozue Bessho (mimoid)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Shuma Hirose (CALF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Animation Production Manager："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Akihiko Wakahoi (mimoid)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Mai Takeshita (CALF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Animator："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Kazuki Sekiguchi (CALF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Jun Takizawa (CALF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Yukie Nakauchi (CALF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Akifumi Nonaka (CALF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Character Animator："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Sota Fukushima (mimoid)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Zhang Shuyun (mimoid)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Mari Takahashi"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Effect Animation Director：NOWOKA (bees inc.)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Effect Animation Producer：YAMAAD (bees inc.)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Effect Animator："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "funa (bees inc.)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "humuu (bees inc.)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "my0nruri (bees inc.)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Eekee"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Kahaku Kurono"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Kwootsu"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Mizumi"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Sage"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Puppet Animator：Hiroshi Yamakawa (MULTRA)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Animation Compositor：Obi"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "3DCG Animator："
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Satoshi Takeno (MontBlanc Pictures)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Ayano Tamura (MontBlanc Pictures)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Sound Producer：Katsuya Yamada (aiin)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Sound Production Manager：Yasunori Okada (aiin)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Online Editor：Shunsuke Endo (Kicks)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Mixer：Ryo Ishizaka"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Editor(logo rush)：Ukyo Inaba (EPOCH)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1f4bfd7940f68013bcb5d017703a272f",
+   "title": "『いつかの自分へ。』EP",
+   "slug": "ep-3a272f",
+   "year": "2025",
+   "role": [
+    "Graphic Design",
+    "VIDEO",
+    "Motion"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 7,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "1f4bfd7940f68013bcb5d017703a272f.webp",
+     "small": "1f4bfd7940f68013bcb5d017703a272f.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    }
+   ]
+  },
+  {
+   "id": "164bfd7940f68094820acde751917aca",
+   "title": "DORIDORI “Lucky Doki”",
+   "slug": "doridori-lucky-doki-917aca",
+   "year": "2024",
+   "role": [
+    "Director",
+    "Motion",
+    "VIDEO"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 8,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "164bfd7940f68094820acde751917aca.webp",
+     "small": "164bfd7940f68094820acde751917aca.webp",
+     "w": 1058,
+     "h": 595,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/c_9UTrrqcLI"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "DORIDORI(도리도리) - 'Lucky Doki' Official M/V"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "共同ディレクターとして参加しました！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "164bfd7940f68086b701fd8a47c8ec98",
+   "title": "muque - feelin'",
+   "slug": "muque-feelin-c8ec98",
+   "year": "2024",
+   "role": [
+    "Motion",
+    "Graphic Design"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 9,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "164bfd7940f68086b701fd8a47c8ec98.webp",
+     "small": "164bfd7940f68086b701fd8a47c8ec98.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/lQlFzYko6Q4"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "feelin'のロゴ、ゲームの中のUIを担当いたしました！"
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "［CG Staff Credits］"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Direction: GROUPN"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "CG Director: Yuya Utamura"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "UI / Logo Designer: BBBBB_old (SIGNIF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "CG Producer: Musashi Ito (SIGNIF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Producer: Kaishu Kamotani"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1adbfd7940f680fe94c8dcc3d4fd129b",
+   "title": "第100回仮装大賞ブランデッドムービー",
+   "slug": "100-fd129b",
+   "year": "2025",
+   "role": [
+    "Motion",
+    "Graphic Design",
+    "VIDEO"
+   ],
+   "genre": [
+    "CM"
+   ],
+   "order": 10,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "1adbfd7940f680fe94c8dcc3d4fd129b.webp",
+     "small": "1adbfd7940f680fe94c8dcc3d4fd129b.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/JAfIGbAmO_0"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "2025年1月放送した『第100回欽ちゃん&香取慎吾の全日本仮装大賞』ブランデッドムービーの\nグラフィックデザインとモーションを担当しました！"
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "[Credits]"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Producer / Creative Director : 椎木 光 (kome inc.)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Copy Writer : 三浦 麻衣"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Director : 星 竜太（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Director : 喜多 頌一（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Motion Graphics Designer : BBBBB_old（SIGNIF）"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Motion Graphics Designer : ひろつぐ"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Sound : TPSOUND"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "164bfd7940f680b1a5cad76edba45ad3",
+   "title": "でんぱ組.inc「BPM285EX」",
+   "slug": "inc-bpm285ex-a45ad3",
+   "year": "2024",
+   "role": [
+    "Motion",
+    "VIDEO"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 11,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "164bfd7940f680b1a5cad76edba45ad3.webp",
+     "small": "164bfd7940f680b1a5cad76edba45ad3.webp",
+     "w": 1058,
+     "h": 595,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/H6gyvcPWM-s"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "WarpTunnel、文字&エフェクトアニメーションの一部を担当しました！\n参加できてとても嬉しかったです！"
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "［CG Team Credit］"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Director: かっさん (Neko Hacker / OFUTONE)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Camera: かさたく"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "CG Director:ふにゃ (SIGNIF / OFUTONE)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "CG Designer: Akari Kumagai (SIGNIF), BBBBB_old (SIGNIF), Yuya Utamura"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Effect Animator: らんか"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Logo Designer: サワイシンゴ"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "CG Producer: Musashi ito (SIGNIF)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "164bfd7940f6802ba24bd281fecd9810",
+   "title": "オーイシマサヨシ - あとの祭り",
+   "slug": "cd9810",
+   "year": "2024",
+   "role": [
+    "Motion",
+    "VIDEO"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 12,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "164bfd7940f6802ba24bd281fecd9810.webp",
+     "small": "164bfd7940f6802ba24bd281fecd9810.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/1U_UbDfaV44"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "マサヨシ走馬灯劇場を担当しました！\nそれぞれ個性が出るカットがとても多くて面白かったです。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "164bfd7940f6809bb194edfb24f90691",
+   "title": "MyGO!!!!!「端程山」",
+   "slug": "mygo-f90691",
+   "year": "2024",
+   "role": [
+    "Illustrator"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 13,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "164bfd7940f6809bb194edfb24f90691.webp",
+     "small": "164bfd7940f6809bb194edfb24f90691.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/1c2uSrAGF9Q"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "映像の中のポラロイド絵の演出、コンテ、背景絵などを担当しました。"
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "[MV Credit]"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Director / Compositor: Daiki Hanasaka"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Character Design / Illustrator: Kanade"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Animator: Ranka, Haru Yamao, Ryu Takahashi, Moeko Yano"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Illustrator: BBBBB_old (SIGNIF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "3D Modeling: Yuya Wakayama (Cre-p)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Producer: Yoshiki Kawasaki (SIGNIF)"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "Production Manager: Musashi Ito (SIGNIF)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f1316174aa5640de94f4662c9e61fcd2",
+   "title": "ESAI & WaMi - 「唯我独尊」",
+   "slug": "esai-wami-61fcd2",
+   "year": "2023",
+   "role": [
+    "Director",
+    "Art Director",
+    "Motion",
+    "VIDEO"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 14,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "f1316174aa5640de94f4662c9e61fcd2.webp",
+     "small": "f1316174aa5640de94f4662c9e61fcd2.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/-RurtIgw9ww"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "お二人の共作「ESAI & WaMi - 「唯我独尊」のミュージックビデオを担当しました。"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "CD, Illust: @waccawaca\nD, AD, Movie: @BBBBB_old"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "164bfd7940f680f08f36fcb3486a0b60",
+   "title": "星街すいせい「ザイオン」",
+   "slug": "6a0b60",
+   "year": "2023",
+   "role": [
+    "Motion",
+    "VIDEO"
+   ],
+   "genre": [
+    "Game",
+    "Music"
+   ],
+   "order": 15,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "164bfd7940f680f08f36fcb3486a0b60.webp",
+     "small": "164bfd7940f680f08f36fcb3486a0b60.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/liCsjACEeJA"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "モーショングラフィックパートを担当しました。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "68a9745c6fb94d6abea910963fdb4b8f",
+   "title": "'The Umbra' XFD",
+   "slug": "the-umbra-xfd-db4b8f",
+   "year": "2023",
+   "role": [
+    "VIDEO"
+   ],
+   "genre": [
+    "PV",
+    "Music"
+   ],
+   "order": 16,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "68a9745c6fb94d6abea910963fdb4b8f.webp",
+     "small": "68a9745c6fb94d6abea910963fdb4b8f.webp",
+     "w": 1058,
+     "h": 595,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/OnJuGTW9wkY"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "ARForestさんの2枚目のコンピレーションアルバム、The Umbra XFDを担当しました。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c49cd57c25cf4996a2671d2de01034a0",
+   "title": "Glimmering",
+   "slug": "glimmering-1034a0",
+   "year": "2022",
+   "role": [
+    "Director",
+    "Animator",
+    "Motion"
+   ],
+   "genre": [
+    "Game"
+   ],
+   "order": 17,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "c49cd57c25cf4996a2671d2de01034a0.webp",
+     "small": "c49cd57c25cf4996a2671d2de01034a0.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/pDBPvyZg4c0"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "『私たちは友達になれるかな？』"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "耳が痛くて不登校になった「マシロ」にクラスメイト、「クロ」が家にやってくる。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5a628fad21a744188f391c64895e9671",
+   "title": "TRPNO",
+   "slug": "trpno-5e9671",
+   "year": "2022",
+   "role": [
+    "ALL"
+   ],
+   "genre": [
+    "Game"
+   ],
+   "order": 18,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "5a628fad21a744188f391c64895e9671.webp",
+     "small": "5a628fad21a744188f391c64895e9671.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/ty2jyqa-k1o"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "TRPNOはジャズバーで日常からの逸脱と休息を楽しむという内容のミュージックビデオです。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a725d9a8a9914001be1f29ffbb1cc09c",
+   "title": "LIGHTYEAR",
+   "slug": "lightyear-1cc09c",
+   "year": "2022",
+   "role": [
+    "ALL"
+   ],
+   "genre": [
+    "Game"
+   ],
+   "order": 19,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "a725d9a8a9914001be1f29ffbb1cc09c.webp",
+     "small": "a725d9a8a9914001be1f29ffbb1cc09c.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/pqoNaLboVyU"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "LIGHTYEARは私の実際の話を基にしたミュージックビデオです"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "65ad1482e1a44da4bc113b903b8e7f3e",
+   "title": "‘Deep Inside’ XFD",
+   "slug": "deep-inside-xfd-8e7f3e",
+   "year": "2022",
+   "role": [
+    "VIDEO"
+   ],
+   "genre": [
+    "PV",
+    "Music"
+   ],
+   "order": 20,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "65ad1482e1a44da4bc113b903b8e7f3e.webp",
+     "small": "65ad1482e1a44da4bc113b903b8e7f3e.webp",
+     "w": 1058,
+     "h": 595,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/cOmG2U83mcc"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "ARForestさんの3枚目のアルバム、Deep Inside PVを担当しました。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1f3bfd7940f6801ea211f639464e2863",
+   "title": "Spica EP",
+   "slug": "spica-ep-4e2863",
+   "year": "2024",
+   "role": [
+    "Graphic Design"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 21,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "1f3bfd7940f6801ea211f639464e2863.webp",
+     "small": "1f3bfd7940f6801ea211f639464e2863.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "Emoism Recordsから発売したアルバムデザインを担当しました！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2a95a5019804456ca0b67123004cdbc8",
+   "title": "Love In The Future EP & The Memory of Archive",
+   "slug": "love-in-the-future-ep-the-memory-of-archive-4cdbc8",
+   "year": "2023",
+   "role": [
+    "Graphic Design"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 22,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "2a95a5019804456ca0b67123004cdbc8.webp",
+     "small": "2a95a5019804456ca0b67123004cdbc8.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "Emoism Recordsから発売した2つのアルバムデザインを担当しました！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c9c16d69c3e042c1a9a163b338340e7c",
+   "title": "INSTALL",
+   "slug": "install-340e7c",
+   "year": "2023",
+   "role": [
+    "Graphic Design"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 23,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "c9c16d69c3e042c1a9a163b338340e7c.webp",
+     "small": "c9c16d69c3e042c1a9a163b338340e7c.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/zd_N88WqZXI"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "INSTALL / Album Design"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de6ef5c643b44420b52e32ee1ef1d988",
+   "title": "Emoism Gathering 2023",
+   "slug": "emoism-gathering-2023-f1d988",
+   "year": "2023",
+   "role": [
+    "Graphic Design"
+   ],
+   "genre": [
+    "Party"
+   ],
+   "order": 24,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "de6ef5c643b44420b52e32ee1ef1d988.webp",
+     "small": "de6ef5c643b44420b52e32ee1ef1d988.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "去年に続き、Emoism RecordsのDJing PartyであるEmoism Gathering 2023のポスターです。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2aa8f28d997e49308d24748225170909",
+   "title": "Emoism Gathering 2022",
+   "slug": "emoism-gathering-2022-170909",
+   "year": "2022",
+   "role": [
+    "Art Director",
+    "Graphic Design"
+   ],
+   "genre": [
+    "Party"
+   ],
+   "order": 25,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "2aa8f28d997e49308d24748225170909.webp",
+     "small": "2aa8f28d997e49308d24748225170909.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "彼らのDJing PartyであるEmoism Gathering 2022のポスターです。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "97f1f67d12d94b77ba8c8aaf6cbc1b10",
+   "title": "Untitled",
+   "slug": "untitled-bc1b10",
+   "year": "2024",
+   "role": [
+    "Graphic Design"
+   ],
+   "genre": [
+    "Book"
+   ],
+   "order": 26,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "97f1f67d12d94b77ba8c8aaf6cbc1b10.webp",
+     "small": "97f1f67d12d94b77ba8c8aaf6cbc1b10.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "Untitled / Book Design\nClient&Illust: Nueegochi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a350cef3c6a8424bb6e96dad17025f1c",
+   "title": "Salpa",
+   "slug": "salpa-025f1c",
+   "year": "2022",
+   "role": [
+    "Graphic Design"
+   ],
+   "genre": [
+    "Music"
+   ],
+   "order": 27,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "a350cef3c6a8424bb6e96dad17025f1c.webp",
+     "small": "a350cef3c6a8424bb6e96dad17025f1c.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/aPOxCKXv11U"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "EPのテーマは「深海の生き物」。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5669f9f7df52475482a3bce9ab479dc3",
+   "title": "VMAJ 2022",
+   "slug": "vmaj-2022-479dc3",
+   "year": "2022",
+   "role": [
+    "VTR",
+    "Motion"
+   ],
+   "genre": [
+    "Program"
+   ],
+   "order": 28,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "5669f9f7df52475482a3bce9ab479dc3.webp",
+     "small": "5669f9f7df52475482a3bce9ab479dc3.webp",
+     "w": 1058,
+     "h": 595,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/a5YfnSWFEHg"
+    }
+   ]
+  },
+  {
+   "id": "df59a9d058334043b24565d8d3f4f697",
+   "title": "「ワクワクがリンクする。」 INSTAX mini Link 2",
+   "slug": "instax-mini-link-2-f4f697",
+   "year": "2022",
+   "role": [
+    "Graphic Design",
+    "Motion"
+   ],
+   "genre": [
+    "CM"
+   ],
+   "order": 29,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "df59a9d058334043b24565d8d3f4f697.webp",
+     "small": "df59a9d058334043b24565d8d3f4f697.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/WXb6DiQwDcU"
+    }
+   ]
+  },
+  {
+   "id": "f82ce4a2be0e4dfb9a3234eb208bfb22",
+   "title": "TERRA’N’BASS",
+   "slug": "terranbass-8bfb22",
+   "year": "2022",
+   "role": [
+    "ALL"
+   ],
+   "genre": [
+    "Music",
+    "PV"
+   ],
+   "order": 30,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "f82ce4a2be0e4dfb9a3234eb208bfb22.webp",
+     "small": "f82ce4a2be0e4dfb9a3234eb208bfb22.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/P1PgZM2cEo0"
+    }
+   ]
+  },
+  {
+   "id": "2cc47413a23a418893e552157580074f",
+   "title": "바람의 날개",
+   "slug": "80074f",
+   "year": "2019",
+   "role": [
+    "Director",
+    "Animator",
+    "Motion"
+   ],
+   "genre": [
+    "Game"
+   ],
+   "order": 31,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "2cc47413a23a418893e552157580074f.webp",
+     "small": "2cc47413a23a418893e552157580074f.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/QWABKe60qqs"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "少女リアは病床にある母のミアを向けて飛行機を作る"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daa52d4d43a040c98d5e641ead7f4fc0",
+   "title": "Logo & NameCard Mockup",
+   "slug": "logo-namecard-mockup-7f4fc0",
+   "year": "2023",
+   "role": [
+    "Graphic Design"
+   ],
+   "genre": [
+    "Branding"
+   ],
+   "order": 32,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "daa52d4d43a040c98d5e641ead7f4fc0.webp",
+     "small": "daa52d4d43a040c98d5e641ead7f4fc0.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "2017年から2022年まで製作したロゴおよびモックアップ名刺を集めて撮影しました。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3e0b9fb4ba1a4b408cb00335e44bdce7",
+   "title": "Dead Eye",
+   "slug": "dead-eye-4bdce7",
+   "year": "2023",
+   "role": [
+    "ALL"
+   ],
+   "genre": [
+    "Game"
+   ],
+   "order": 33,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "3e0b9fb4ba1a4b408cb00335e44bdce7.webp",
+     "small": "3e0b9fb4ba1a4b408cb00335e44bdce7.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/z5RK34J58yY"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "曲を聴くたびに『マカロニ・ウェスタン』が思い浮かんで一筆揮毫で面白く描きました！！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adca1405d05b4156ae9b21a2662bc4fd",
+   "title": "Phosphene",
+   "slug": "phosphene-2bc4fd",
+   "year": "2022",
+   "role": [
+    "ALL"
+   ],
+   "genre": [
+    "Game"
+   ],
+   "order": 34,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "adca1405d05b4156ae9b21a2662bc4fd.webp",
+     "small": "adca1405d05b4156ae9b21a2662bc4fd.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "ゲームLanotaの収録曲「Phosphene」のイラストです。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9c9ca0330ccd4b828be459b8fd31b427",
+   "title": "Sixtar Gate: STARTRAIL GAME UI",
+   "slug": "sixtar-gate-startrail-game-ui-31b427",
+   "year": "2021",
+   "role": [
+    "Graphic Design"
+   ],
+   "genre": [
+    "Game"
+   ],
+   "order": 35,
+   "created": "",
+   "edited": "",
+   "body": [
+    {
+     "k": "image",
+     "src": "9c9ca0330ccd4b828be459b8fd31b427.webp",
+     "small": "9c9ca0330ccd4b828be459b8fd31b427.webp",
+     "w": 1458,
+     "h": 820,
+     "caption": ""
+    },
+    {
+     "k": "video",
+     "url": "https://youtu.be/psJsL2EY9io"
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "Prototype UI, Game Gear, Grade Text … etc"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "about": [
+  {
+   "k": "video",
+   "url": "https://vimeo.com/1256056660",
+   "poster": {
+    "src": "reel.webp",
+    "small": "reel.webp",
+    "w": 1058,
+    "h": 595
+   }
+  },
+  {
+   "k": "p",
+   "text": [
+    {
+     "t": "初めまして。おび（Obi a.k.a BBBBB_old）と申します。"
+    }
+   ]
+  },
+  {
+   "k": "p",
+   "text": [
+    {
+     "t": "私は漫画·アニメ文化に影響を受けて\n映像、グラフィックデザイン、イラスト、アニメ撮影など多様な制作をしています。"
+    }
+   ]
+  },
+  {
+   "k": "p",
+   "text": [
+    {
+     "t": "制作に関するご依頼、ご相談など、お気軽にメールをお問い合わせください。\n依頼内容、期間、予算などをできるだけ書いていただければ幸いです。"
+    }
+   ]
+  },
+  {
+   "k": "p",
+   "text": [
+    {
+     "t": "他の作業はInstagramの方にアップロードされています。"
+    }
+   ]
+  },
+  {
+   "k": "toggle",
+   "text": [
+    {
+     "t": "2026"
+    }
+   ],
+   "kids": [
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "【シンデレラガールズ】「HOURGLASS」15周年記念 Official Music Video",
+       "href": "https://youtu.be/58veP-4zgUk"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Director, DoP, Anime Compositing}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "™️ Hexacube Branding",
+       "href": "https://x.com/hexacube0415/status/2107786007148191788/photo/1"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Logo, Branding}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 サンクチュアリ / 初音ミク - 39tuary",
+       "href": "https://youtu.be/Xc8EAOA_R9Y"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : DoP, Anime Compositing, Digital Colorist}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "【Official Music Video】羅永線 (Line) / MyGO!!!!!",
+       "href": "https://youtu.be/4as52H1v3XI"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Director, DoP, Anime Compositing}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 [MV] Patchwork-Hero - Hibachi Mana",
+       "href": "https://youtu.be/lgS25Ru0kEM"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role :  DoP, Anime Compositing, Edit, 2D-works}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "💿 INuya 2nd EP 『 𝗦𝗶𝗺𝘂𝗹𝗮𝘁𝗼𝗿 𝗚𝗶𝗿𝗹 』",
+       "href": "https://big-up.style/ZckOIpoY0h"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Design, XFD}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 Stay Focused - Ironmouse",
+       "href": "https://youtu.be/ECESvQWVX0A"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Motion Designer}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 ポケモン30周年記念スペシャルムービー",
+       "href": "https://youtu.be/X618m65s3Gg"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Animation Compositor}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY記念ロゴデザイン",
+       "href": "https://x.com/SIGNIF_Inc/status/2031702256853360811"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Director / Design}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 BABYMONSTER \"LOVE MONSTERS\" | JAPAN FAN CONCERT 2025",
+       "href": "https://x.com/bbbbb_old/status/2020027427297325301"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Graphic Designer}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "™️ "
+      },
+      {
+       "t": "SoySauce Studio Online Branding",
+       "href": "https://x.com/SoySauceStudio/status/2017915959349235979"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Logo, Branding}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "toggle",
+   "text": [
+    {
+     "t": "2025"
+    }
+   ],
+   "kids": [
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 MELLOW DEAR US「Dear World」",
+       "href": "https://youtu.be/GYJ_JJfT7Vs"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Stage MotionGraphics}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 MyGO!!!!!「エガクミライ」MV",
+       "href": "https://www.youtube.com/watch?v=55QclsX-8dg"
+      },
+      {
+       "t": " "
+      },
+      {
+       "t": "📝",
+       "href": "https://note.com/bbbbb_old/n/n66baf6d08c1d"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Anime Compositing}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 Aqours特別映像、新宿ウォール456プレミアム＋",
+       "href": "https://x.com/SIGNIF_Inc/status/1937078206496161985"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Designer}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 【Official Music Video】 春日影 (MyGO!!!!! ver.) / MyGO!!!!!",
+       "href": "https://youtu.be/ZsvJUh03MwI"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Animator}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "💿 muyu 『いつかの自分へ。』EP | Album&XFD Design",
+       "href": "https://x.com/muyu_pianoN/status/1913896382789980424"
+      },
+      {
+       "t": " "
+      },
+      {
+       "t": "📝",
+       "href": "https://note.com/bbbbb_old/n/n75d049a109cd"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Graphic Designer}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 アニメ「鬼滅の刃」×「MLB Tokyo Series presented by Guggenheim」コラボレーションムービー",
+       "href": "https://youtu.be/V32CMrkEkcg"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Monitor Graphics}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 THE MAKING OF PROMARE 展",
+       "href": "https://art.parco.jp/parcomuseum/detail/?id=1658"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role: Special Video Making}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 LAPOSTA 2025",
+       "href": "https://lapone.jp/feature/laposta2025"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : CG Designer & Storyboard Artist}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 第100回仮装大賞ブランデッドムービー",
+       "href": "https://youtu.be/JAfIGbAmO_0"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Graphic&Motion Design}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "toggle",
+   "text": [
+    {
+     "t": "2024"
+    }
+   ],
+   "kids": [
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬【Official Music Video】夜隠染 / MyGO!!!!!【オリジナル楽曲】",
+       "href": "https://youtu.be/7kPyHJ2SA9g"
+      },
+      {
+       "t": " "
+      },
+      {
+       "t": "📝",
+       "href": "https://note.com/bbbbb_old/n/ne31c783511e1"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Rold : Character Design, Illustrator, Animator}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "💿 Emoism Records - Spica EP | Album Design",
+       "href": "https://x.com/riranofficial/status/1850343715493290427/photo/1"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Rold : Graphic Design}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 ILLIT (아일릿) ‘Cherish (My Love)’ Official MV",
+       "href": "https://youtu.be/tbDGl7jEazA"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Interpreter}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 muque - feelin'(Official Music Video)",
+       "href": "https://youtu.be/lQlFzYko6Q4"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : UI & Logo Designer}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 DORIDORI(도리도리) - 'Lucky Doki' Official M/V",
+       "href": "https://youtu.be/c_9UTrrqcLI"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Co-Director}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 "
+      },
+      {
+       "t": "でんぱ組.inc「BPM285EX」Music Video",
+       "href": "https://youtu.be/H6gyvcPWM-s"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : CG Designer}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "💿 awfuless - stupor -phase L- | Album Design",
+       "href": "https://youtu.be/VfZCWqH4DIM"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Artwork}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 nævis 나이비스 'Done' MV",
+       "href": "https://youtu.be/2ZdVzQRkS4c"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Interpreter}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 オーイシマサヨシ - あとの祭り [Official Video]",
+       "href": "https://youtu.be/1U_UbDfaV44"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : CG Artist}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 BamBam 'LAST PARADE' MV",
+       "href": "https://youtu.be/quNtPI4bmPA"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Interpreter}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 【Official Music Video】端程山 / MyGO!!!!!【オリジナル楽曲】",
+       "href": "https://youtu.be/1c2uSrAGF9Q"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Illustrator}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 専門学校HAL 2024年度WEB MOVIE 「本気」篇",
+       "href": "https://youtu.be/B1qBgutw2jI"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : 2D Effect}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 ぴえろ45周年記念PV | Pierrot 45th Anniversary Movie",
+       "href": "https://www.youtube.com/watch?v=tJdmKqENOrE"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Logo Motion}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "💿 awfuless - All I want (2024 Remastered) | Album Design",
+       "href": "https://youtu.be/mKmy6A2XvUo"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Artwork}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "💿 awfuless - Secret (2024 Remastered) | Album Design",
+       "href": "https://youtu.be/7GaO2V65a2Y"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Artwork}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 Midnight Grand Orchestra 1st LIVE 「Midnight Mission」",
+       "href": "https://twitter.com/BBBBB_old/status/1759912736711168325"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Graphic Designer}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "📖 Untitled | Arknights Fan Artbook",
+       "href": "https://www.instagram.com/p/C4f23RIp_0T/?img_index=1"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Graphic Designer}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "💿 7OAST - UWASA | Album Design",
+       "href": "https://www.youtube.com/watch?v=X40pvElDbGU"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Graphic Designer}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "💿 awfuless & reeload - crimsonred. | Album Design",
+       "href": "https://youtu.be/OZGKnt6uBj0"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Artwork}"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "🎬 "
+      },
+      {
+       "t": "「東京卍リベンジャーズ 描き下ろし新体験展 最後の世界線」",
+       "href": "https://twitter.com/BBBBB_old/status/1743208163586036193"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "{Role : Manga Retoucher}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "toggle",
+   "text": [
+    {
+     "t": "Old"
+    }
+   ],
+   "kids": [
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "2023"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "💿 Emoism Records - The Memory of Archive | Album Design",
+         "href": "https://twitter.com/BBBBB_old/status/1739634900410720297"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : Graphic Designer}"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "💿 Emoism Records - Love In The Future EP | Album Design",
+         "href": "https://www.youtube.com/watch?v=9n2dbnh5D5Q"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : Graphic Designer}"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "💿 Maple Cafeteria 1st Album - INSTALL | Album Design",
+         "href": "https://youtu.be/zd_N88WqZXI"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : Graphic Designer}"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "™️ Photographer Chati Logo & NameCard",
+         "href": "https://twitter.com/BBBBB_old/status/1730918245237190799"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : Graphic Designer}"
+        }
+       ]
+      },
+      {
+       "k": "quote",
+       "text": [
+        {
+         "t": "（プレビューでは一部のみ表示）"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "2022"
+      }
+     ],
+     "kids": [
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "🎬 EZ2ON REBOOT : R “Glimmering / ARForest” 📝",
+         "href": "https://www.youtube.com/watch?v=u3d4JGDQv_Q"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : Dir ,Orig, CD, SB,  Anim, Compos… More}"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "🎬 EZ2ON REBOOT : R “TRPNO / Nauts” 📝",
+         "href": "https://youtu.be/ty2jyqa-k1o"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : ALL}"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "🎬 EZ2ON REBOOT : R “Zekk / LIGHTYEAR” 📝",
+         "href": "https://youtu.be/pqoNaLboVyU"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : ALL}"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "🎬 Video Music Awards Japan 2022",
+         "href": "https://www.instagram.com/reel/CrQUkOZsAaw/"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : VTR}"
+        }
+       ]
+      },
+      {
+       "k": "quote",
+       "text": [
+        {
+         "t": "（プレビューでは一部のみ表示）"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "k": "toggle",
+     "text": [
+      {
+       "t": "2013~2021"
+      }
+     ],
+     "kids": [
+      {
+       "k": "h3",
+       "text": [
+        {
+         "t": "2021"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "™️ SeeU 10th anniversary Logo",
+         "href": "https://twitter.com/BBBBB_old/status/1455732715844608004"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : Logo Design}"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "™️ Paxiom Branding",
+         "href": "https://mobile.twitter.com/BBBBB_old/status/1460884830569127940"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : All}"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "🕹️ Sixtar Gate Prototype UI, Gear, Eyecatch",
+         "href": "https://store.steampowered.com/app/1802720/Sixtar_Gate_STARTRAIL/"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "1 | 2 | 3 | 4",
+         "href": "https://twitter.com/BBBBB_old/status/1476477125364711425"
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": [
+        {
+         "t": "{Role : Design}"
+        }
+       ]
+      },
+      {
+       "k": "quote",
+       "text": [
+        {
+         "t": "（プレビューでは一部のみ表示）"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "toggle",
+   "text": [
+    {
+     "t": "📝 Press"
+    }
+   ],
+   "kids": [
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "Maxon One | 2025 Demo Reel",
+       "href": "https://youtu.be/-nCaykJUhFg?t=92"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": [
+      {
+       "t": "[리뷰]마침내 완성된 선물, 이지투온 리부트 : R 프레스티지 패스 챕터 2-2",
+       "href": "http://gamefocus.co.kr/detail.php?number=137257&thread=14r02"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "bbbbbold-site",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node src/check.mjs",
+    "sync": "node src/sync.mjs",
+    "build": "node src/build.mjs",
+    "demo": "node src/build.mjs --demo"
+  },
+  "dependencies": { "sharp": "^0.34.0" }
+}
